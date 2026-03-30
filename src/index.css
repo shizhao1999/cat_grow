@@ -1,0 +1,27 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --cat-pink: #FFB6C1;
+  --cat-blue: #B0E0E6;
+  --cat-yellow: #FFFACD;
+}
+
+body {
+  @apply bg-[#FFF9F9] text-gray-800;
+  font-family: 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif;
+  overflow-x: hidden;
+}
+
+.cat-card {
+  @apply bg-white rounded-2xl shadow-sm border border-pink-100 p-4;
+}
+
+.cat-btn {
+  @apply bg-primary hover:bg-primary-dark text-white font-medium py-2 px-4 rounded-full transition-colors;
+}
+
+.cat-input {
+  @apply border-pink-100 focus:border-primary focus:ring-primary rounded-xl;
+}
